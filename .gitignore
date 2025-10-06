@@ -3,4 +3,5 @@
 lib
 include
 bin
-
+.DS_Store
+.git
